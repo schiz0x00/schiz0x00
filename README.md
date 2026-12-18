@@ -14,7 +14,7 @@
 
 ### About
 
-Mostly TypeScript and Python, with Go for when performance really matters and Rust for tools
+Mostly TypeScript and Python, with Rust and Go for when performance really matters and Rust for tools
 that talk to hardware. Web applications, backend services, automation, and the Linux
 infrastructure they run on, plus desktop and mobile apps when the tool needs to live there.
 
